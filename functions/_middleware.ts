@@ -1,3 +1,4 @@
+import { renderPriorityPaths } from "../src/data/priorityPaths";
 /**
  * Cloudflare Pages Functions Middleware
  *
@@ -1116,7 +1117,7 @@ export const onRequest = async (context: {
   const pageFaqs = productFaqs[pathname] ?? [];
   // The same initial content is available to every visitor before React mounts.
   // No user-agent detection: ordinary crawlers can discover the page as well.
-  const initialHtml = post ? buildArticleHtml(post) : buildPageHtml(meta, pageFaqs);
+  const initialHtml = (post ? buildArticleHtml(post) : buildPageHtml(meta, pageFaqs)) + ((pathname === "/" || pathname === "/ro") ? renderPriorityPaths(lang) : "");
 
   // Build extra <head> scripts to inject
   let extraHead = "";

@@ -10,7 +10,9 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE = "https://thermodmr.com";
-const today = new Date().toISOString().slice(0, 10);
+// Use editorial modification dates, never the deployment date.
+// Omit lastmod when the source does not supply a reliable date.
+const pageModified = { "/": "2026-11-16", "/ro": "2026-11-16" };
 
 // ── Parse PAGES dal middleware ───────────────────────────────────────────────
 const mw = fs.readFileSync(path.join(root, "functions/_middleware.ts"), "utf8");
@@ -73,13 +75,12 @@ const esc = (s) =>
 const urls = pages
   .map((p) => {
     const { pri, freq } = rules(p.path);
-    const lastmod = postByPath.get(p.path)?.date ?? today;
+    const lastmod = postByPath.get(p.path)?.date ?? pageModified[p.path];
     return `  <url>
     <loc>${BASE}${esc(p.path)}</loc>
     <xhtml:link rel="alternate" hreflang="it" href="${BASE}${esc(p.alternateIt)}"/>
     <xhtml:link rel="alternate" hreflang="ro" href="${BASE}${esc(p.alternateRo)}"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${esc(p.alternateIt)}"/>
-    <lastmod>${lastmod}</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${esc(p.alternateIt)}"/>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ""}
     <changefreq>${freq}</changefreq>
     <priority>${pri}</priority>
   </url>`;

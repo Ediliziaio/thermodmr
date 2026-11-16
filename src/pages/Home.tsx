@@ -1,3 +1,4 @@
+import { PriorityPaths } from "@/components/PriorityPaths";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
@@ -828,6 +829,7 @@ const Home = () => {
     <ChiSiamoSection />
     <Stats />
     <Products />
+    <PriorityPaths />
     <WhyThermoDMR />
     <Guarantees />
     <FindDealer />
