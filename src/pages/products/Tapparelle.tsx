@@ -14,9 +14,7 @@ import RelatedProducts from "@/components/products/RelatedProducts";
 import ProductFaq from "@/components/products/ProductFaq";
 
 const galleryImages = [
-  { src: imgTapparella, alt: "Tapparella coibentata in alluminio ThermoDMR - risparmio energetico fino al 30% e oscuramento totale", caption: "Tapparella in alluminio coibentato ad alta resistenza" },
-  { src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80", alt: "Lamella tapparella coibentata ThermoDMR - dettaglio profilo alluminio con schiuma poliuretanica", caption: "Lamelle in alluminio coibentato ad alta resistenza" },
-  { src: "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=1200&q=80", alt: "Tapparelle ThermoDMR su facciata moderna - integrazione estetica e protezione anti-intrusione", caption: "Integrazione estetica con facciate contemporanee" },
+  { src: imgTapparella, alt: "Tapparella avvolgibile grigia installata su una finestra", caption: "Tapparella in alluminio coibentato ad alta resistenza" },
 ];
 
 import { fadeUp, stagger, inViewOptions as inViewOpts } from "@/lib/animations";

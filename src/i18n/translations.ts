@@ -1296,7 +1296,7 @@ const it: Translations = {
       ctaTitle: "Interessato al DMR PASSIVE?",
       galleryCaptions: [
         "Integrazione perfetta in architetture moderne",
-        "Prestazioni certificate Passivhaus",
+        "Finiture dei serramenti in un ambiente interno",
         "Triplo vetro basso emissivo con doppio gas argon",
         "Design minimale con profili a vista ridotta",
       ],
@@ -2272,7 +2272,7 @@ const ro: Translations = {
       ctaTitle: "Interesat de DMR PASSIVE?",
       galleryCaptions: [
         "Integrare perfectă în arhitecturi moderne",
-        "Performanțe certificate Passivhaus",
+        "Finisajele ferestrelor într-un spațiu interior",
         "Triplu sticlă low-emissive cu gaz argon dublu",
         "Design minimalist cu profile la vedere reduse",
       ],

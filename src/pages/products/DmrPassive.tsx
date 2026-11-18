@@ -26,10 +26,11 @@ import ProductGallery from "@/components/products/ProductGallery";
 import ProductComparison from "@/components/products/ProductComparison";
 import RelatedProducts from "@/components/products/RelatedProducts";
 import ProductFaq from "@/components/products/ProductFaq";
+import finestraBicolore from "@/assets/thermodmr-finestra-bicolore.webp";
 
 const galleryImages = [
   { src: "https://thermodmr.com/images/thermodmr-finestre-pvc-interni.webp", alt: "Ambiente interno con finestre in PVC", caption: "Finestre in un ambiente interno" },
-  { src: "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=1200&q=80", alt: "Finestra DMR Passive classe energetica A+ - prestazioni certificate Passivhaus ThermoDMR", caption: "Prestazioni certificate Passivhaus" },
+  { src: finestraBicolore, alt: "Finestra con finitura effetto legno interna e portafinestra bianca", caption: "Finiture dei serramenti in un ambiente interno" },
   { src: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1200&q=80", alt: "Triplo vetro basso emissivo DMR Passive - doppio gas argon isolamento termico massimo", caption: "Triplo vetro basso emissivo con doppio gas argon" },
   { src: "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=1200&q=80", alt: "Finestra PVC DMR Passive villa moderna - design minimale profilo a vista ridotta ThermoDMR", caption: "Design minimale con profili a vista ridotta" },
 ];
