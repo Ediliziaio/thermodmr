@@ -5,7 +5,7 @@ import { publicPageSnapshot } from '../src/lib/publicPageSnapshot.ts';
 import { translations } from '../src/i18n/translations.ts';
 import { allBlogPosts } from '../src/data/blogPosts.ts';
 
-const config = JSON.parse(fs.readFileSync(new URL('../src/data/publicSnapshotRoutes.json', import.meta.url), 'utf8'));
+import config from '../src/data/publicSnapshotRoutes.js';
 const middleware = fs.readFileSync(new URL('../functions/_middleware.ts', import.meta.url), 'utf8');
 const canonicalPaths = new Set([...middleware.matchAll(/^  "(\/[^\"]*)": \{/gm)].map(m => m[1]));
 

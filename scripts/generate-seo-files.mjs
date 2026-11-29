@@ -1,3 +1,4 @@
+import snapshots from "../src/data/publicSnapshotRoutes.js";
 /**
  * Genera public/sitemap.xml, public/feed.xml (IT) e public/ro/feed.xml (RO)
  * a partire dalle pagine dichiarate in functions/_middleware.ts e dagli
@@ -12,7 +13,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE = "https://thermodmr.com";
 // Use editorial modification dates, never the deployment date.
 // Omit lastmod when the source does not supply a reliable date.
-const snapshots = JSON.parse(fs.readFileSync(path.join(root, "src/data/publicSnapshotRoutes.json"), "utf8"));
+
 const pageModified = Object.fromEntries(Object.keys(snapshots.pages).map(p => [p, snapshots.updatedAt]));
 
 // ── Parse PAGES dal middleware ───────────────────────────────────────────────

@@ -1,5 +1,5 @@
 import { translations, type Lang } from "../i18n/translations.ts";
-import routeData from "../data/publicSnapshotRoutes.json" with { type: "json" };
+import routeData from "../data/publicSnapshotRoutes.js";
 
 type Route = { lang: string; kind: string; product?: string };
 const routes: Record<string, Route> = routeData.pages;

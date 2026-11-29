@@ -1,4 +1,5 @@
-{
+// Public route allowlist shared by the edge snapshot and sitemap generator.
+export default {
   "updatedAt": "2026-11-29",
   "pages": {
     "/": {
@@ -136,4 +137,4 @@
       "product": "persiane"
     }
   }
-}
+};
