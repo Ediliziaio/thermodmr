@@ -1,3 +1,4 @@
+import { publicPageSnapshot } from "../src/lib/publicPageSnapshot";
 import { renderPriorityPaths } from "../src/data/priorityPaths";
 /**
  * Cloudflare Pages Functions Middleware
@@ -969,18 +970,19 @@ function extractBlogFaqs(post: BlogPost): ProductFaqItem[] {
   return items.length >= 2 ? items : [];
 }
 
-/** Pagine non-blog: snapshot di contenuto per crawler costruito dai meta già dichiarati. */
+/** Public pages reuse the actual Italian/Romanian UI copy, not just metadata. */
 function buildPageHtml(meta: PageMeta, faqs: ProductFaqItem[] = []): string {
+  const snapshot = publicPageSnapshot(new URL(meta.canonical).pathname, meta.lang, allBlogPosts);
   let html =
     `<main style="max-width:760px;margin:0 auto;padding:24px;font-family:system-ui,-apple-system,sans-serif;line-height:1.65">` +
-    `<h1>${esc(meta.title)}</h1><p>${esc(meta.description)}</p>`;
+    `<h1>${esc(snapshot?.heading ?? meta.title)}</h1><p>${esc(snapshot?.intro ?? meta.description)}</p>` + (snapshot?.html ?? "");
   const j = meta.jsonLd as Record<string, unknown> | null | undefined;
   if (j && j["@type"] === "FAQPage" && Array.isArray(j.mainEntity)) {
     for (const q of j.mainEntity as Array<{ name: string; acceptedAnswer?: { text?: string } }>) {
       html += `<h2>${esc(q.name)}</h2><p>${esc(q.acceptedAnswer?.text || "")}</p>`;
     }
   }
-  if (j && j["@type"] === "Product" && typeof j.description === "string") {
+  if (!snapshot && j && j["@type"] === "Product" && typeof j.description === "string") {
     html += `<p>${esc(j.description)}</p>`;
   }
   for (const f of faqs) {

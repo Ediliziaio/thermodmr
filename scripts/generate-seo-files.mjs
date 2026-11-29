@@ -12,7 +12,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE = "https://thermodmr.com";
 // Use editorial modification dates, never the deployment date.
 // Omit lastmod when the source does not supply a reliable date.
-const pageModified = { "/": "2026-11-16", "/ro": "2026-11-16" };
+const snapshots = JSON.parse(fs.readFileSync(path.join(root, "src/data/publicSnapshotRoutes.json"), "utf8"));
+const pageModified = Object.fromEntries(Object.keys(snapshots.pages).map(p => [p, snapshots.updatedAt]));
 
 // ── Parse PAGES dal middleware ───────────────────────────────────────────────
 const mw = fs.readFileSync(path.join(root, "functions/_middleware.ts"), "utf8");
