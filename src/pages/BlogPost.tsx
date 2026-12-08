@@ -4,6 +4,7 @@ import { Calendar, Clock, ArrowLeft, ChevronRight, ArrowRight, BookOpen, Tag } f
 import PublicNavbar from "@/components/PublicNavbar";
 import PublicFooter from "@/components/PublicFooter";
 import SeoHead from "@/components/SeoHead";
+import GooglePreferiti from "@/components/GooglePreferiti";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { getBlogPostBySlug, getBlogPostsByLang } from "@/data/blogPosts";
 import { canonicalBlogPath, translatedBlogPath } from "@/data/blogTranslations";
@@ -158,6 +159,11 @@ const BlogPost = () => {
               <p className="text-white/60 text-lg leading-relaxed max-w-2xl">
                 {post.description}
               </p>
+
+              <GooglePreferiti
+                label={isRo ? "Adaugă la favorite pe Google" : "Aggiungi ai preferiti su Google"}
+                ariaLabel={isRo ? "Adaugă ThermoDMR la favorite pe Google" : "Aggiungi ThermoDMR ai preferiti su Google"}
+              />
 
               {/* Divider */}
               <div className="mt-8 flex items-center gap-3">
