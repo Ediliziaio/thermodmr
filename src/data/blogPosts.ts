@@ -17,60 +17,34 @@ const itPosts: BlogPost[] = [
   {
     slug: "finestre-pvc-profilo-tedesco-guida-completa",
     lang: "it",
-    title: "Finestre in PVC con Profilo Tedesco: Guida Completa 2026",
-    description: "Cosa sono le finestre PVC con profilo tedesco? Vantaggi, camere, certificazioni e perché costano meno di quanto pensi. Guida aggiornata 2026.",
+    title: "Finestre in PVC con profilo tedesco: come leggere la scheda",
+    description: "Confronta due finestre in PVC con profilo tedesco. Verifica serie, valore Uw, vetro, apertura, posa e voci escluse dal prezzo.",
     date: "2026-03-10",
     category: "Guide",
     readingTime: 8,
     content: `
-<h2>Perché scegliere finestre in PVC con profilo tedesco?</h2>
-<p>Quando senti parlare di <strong>finestre in PVC con profilo tedesco</strong>, stai parlando di serramenti prodotti con profili estrusi in Germania — o secondo standard tedeschi — che rispettano le normative più severe d'Europa per isolamento termico e acustico.</p>
-<p>Il profilo tedesco non è un dettaglio di marketing: è la garanzia che il materiale ha superato test di resistenza, durata e prestazioni energetiche molto più rigidi rispetto ai profili prodotti in altri paesi.</p>
-
-<h2>Quante camere ha un buon profilo PVC?</h2>
-<p>Il numero di camere (le sezioni interne del profilo) determina le prestazioni termiche della finestra. Ecco cosa devi sapere:</p>
+<h2>Cosa indica la dicitura “profilo tedesco”?</h2>
+<p>Quando trovi questa dicitura in un preventivo, chiedi il nome del produttore del profilo e il codice della serie. La provenienza del profilo, il luogo in cui viene assemblata la finestra e il soggetto che cura la posa sono tre informazioni distinte. Scrivile su righe separate. Se una riga rimane vuota, sai già quale domanda fare.</p>
+<h2>Come confrontare due schede per lo stesso vano</h2>
+<p>Parti dalla stanza. Per esempio, una camera affacciata su strada ha una finestra a due ante, un cassonetto da conservare e una scrivania sotto il davanzale. Chiedi a entrambi i fornitori una proposta per le stesse dimensioni, lo stesso verso di apertura e la stessa finitura. Segna il lato da cui osservi il disegno.</p>
 <ul>
-  <li><strong>3 camere</strong> — standard base, adatto a climi temperati</li>
-  <li><strong>5 camere</strong> — ottimo rapporto qualità/prezzo, consigliato per la maggior parte delle abitazioni italiane e rumene</li>
-  <li><strong>6-7 camere</strong> — massimo isolamento, indicato per case passive e climi rigidi</li>
+<li><strong>Profilo.</strong> Trascrivi marca, serie, profondità e numero di camere. Se il preventivo riporta solo il marchio, chiedi quale serie verrà usata per telaio e anta.</li>
+<li><strong>Vetro.</strong> Annota composizione, spessore e sigla del vetrocamera. Controlla se il vetro indicato nella scheda coincide con quello della voce di prezzo.</li>
+<li><strong>Finestra.</strong> Cerca il valore Uw e le dimensioni del campione a cui si riferisce. Verifica se il dato è disponibile per il vano proposto.</li>
+<li><strong>Posa.</strong> Chiedi cosa rimane del telaio esistente e quale passaggio libero resterà a lavoro finito.</li>
 </ul>
-<p>I profili della gamma <a href="/prodotti-pubblico">ThermoDMR</a> utilizzano 5 camere come standard, con opzione 6 camere per la linea DMR Passive.</p>
-
-<h2>Valore Uw: il numero che devi conoscere</h2>
-<p>Il coefficiente di trasmittanza termica <strong>Uw</strong> misura quanta energia termica passa attraverso la finestra. Più è basso, meglio isola:</p>
-<ul>
-  <li>Uw ≤ 1,8 W/m²K — requisito minimo normativa italiana (decreto riqualificazione energetica)</li>
-  <li>Uw ≤ 1,4 W/m²K — standard consigliato per nuove costruzioni</li>
-  <li>Uw ≤ 0,8 W/m²K — casa passiva certificata</li>
-</ul>
-<p>Le finestre DMR Confort e DMR Domus raggiungono Uw da 1,1 a 1,4 W/m²K. La DMR Passive scende sotto 0,8 W/m²K con triplo vetro.</p>
-
-<h2>Isolamento acustico: i dB che cambiano la vita</h2>
-<p>L'indice di abbattimento acustico Rw misura quanto rumore blocca la finestra. Differenza pratica:</p>
-<ul>
-  <li>Rw 30 dB — percepisce metà del rumore esterno</li>
-  <li>Rw 38 dB — adatto a zone semi-urbane (standard ThermoDMR)</li>
-  <li>Rw 44+ dB — indicato per zone ad alta intensità di traffico</li>
-</ul>
-
-<h2>Quanto durano le finestre in PVC?</h2>
-<p>Un profilo PVC di qualità, con la giusta manutenzione, dura <strong>40-50 anni</strong>. Non arrugginisce, non marcisce, non si screpola. La pulizia richiede solo acqua e detergente neutro — niente olio, vernice o prodotti aggressivi.</p>
-<p>ThermoDMR offre <strong>garanzia 15 anni</strong> su tutti i serramenti della gamma, con copertura su profilo, guarnizioni e ferramenta.</p>
-
-<h2>Produzione diretta: cosa cambia per il prezzo?</h2>
-<p>ThermoDMR produce direttamente i propri serramenti — nessun intermediario, nessun rivenditore di secondo livello tra fabbrica e cliente finale. Questo significa:</p>
-<ul>
-  <li>Prezzi più competitivi rispetto ai distributori tradizionali</li>
-  <li>Tempi di consegna certi (mediamente 2-6 settimane)</li>
-  <li>Personalizzazioni disponibili senza costi aggiuntivi elevati</li>
-  <li>Assistenza tecnica diretta dal produttore</li>
-</ul>
-
-<h2>Sostituire le finestre: quando conviene davvero?</h2>
-<p>Se le tue finestre hanno più di 20 anni, è probabile che tu stia pagando il 20-30% in più di energia per riscaldamento e raffrescamento. Il risparmio annuo con finestre in Classe A può coprire il costo dell'investimento in 7-10 anni, spesso meno se si accedono agli incentivi fiscali (detrazione 50% Irpef per ristrutturazioni).</p>
-
-<h2>Come richiedere un preventivo ThermoDMR</h2>
-<p>Compila il <a href="/contatti">modulo di contatto</a> con le misure delle aperture e ricevi un preventivo gratuito entro 24 ore. Per i rivenditori, è disponibile un programma dedicato con prezzi di fabbrica e supporto tecnico: <a href="/diventa-rivenditore">scopri come diventare rivenditore ThermoDMR</a>.</p>
+<h2>Perché il numero di camere da solo non basta</h2>
+<p>Le camere descrivono la sezione del profilo. Due proposte con lo stesso numero di camere possono avere vetri diversi o una superficie di telaio diversa. Se una proposta prevede un montante centrale fisso e l’altra due ante con montante mobile, cambiano anche il passaggio disponibile e il modo in cui usi la finestra.</p>
+<h2>Uw, Ug e Uf in un esempio di preventivo</h2>
+<p>Uw riguarda la finestra completa, Ug il vetro e Uf il telaio. A parità di condizioni, una trasmittanza più bassa indica una minore dispersione termica attraverso l’elemento considerato. Verifica sempre quale elemento stai confrontando.</p>
+<p>Immagina che il venditore A indichi Ug 1,0 W/(m²K) e il venditore B indichi Uw 1,3 W/(m²K). Il numero più basso descrive soltanto il vetro della prima offerta. Per scegliere, chiedi ad A il valore Uw della finestra a due ante e a B la conferma che il valore includa proprio il vetro proposto. Il confronto resta aperto fino a quando entrambi rispondono sulla stessa configurazione.</p>
+<h2>Come valutare la camera affacciata sulla strada</h2>
+<p>Indica quando senti maggiormente il rumore e se lo avverti vicino al vetro, alle battute o al cassonetto. Chiedi a quale configurazione si riferisce il dato acustico della scheda e se riguarda il vetro o il serramento completo. Se il cassonetto resta in opera, chiedi come verrà valutato durante il sopralluogo.</p>
+<h2>Quanto costa davvero il cambio di configurazione?</h2>
+<p>Confronta la stessa fornitura con una sola variante per volta. Per quattro finestre, una maggiorazione ipotetica di 65 euro a finestra per la finitura esterna pesa 260 euro. Se il secondo preventivo comprende già quella finitura, aggiungi i 260 euro solo al primo. Tieni separati smontaggio, trasporto, ripristini e regolazione finale.</p>
+<h2>Una richiesta da copiare per ThermoDMR</h2>
+<p>“Per la camera C01 vorrei due ante e il cassonetto esistente. Potete precisare serie del profilo, composizione del vetro, Uw della finestra proposta e passaggio libero? Indicate separatamente posa, smaltimento e finiture. Vorrei anche sapere chi contattare per le regolazioni dopo la consegna.”</p>
+<p>Puoi inviare il riepilogo tramite il <a href="/contatti">modulo di contatto ThermoDMR</a>. Distingui sempre le misure indicative usate per l’offerta dalle quote definitive del rilievo.</p>
     `.trim(),
   },
 

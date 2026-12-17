@@ -656,8 +656,8 @@ const PAGES: Record<string, PageMeta> = {
 
   // ─── Blog post IT ───────────────────────────────────────────────────────────
   "/blog/finestre-pvc-profilo-tedesco-guida-completa": {
-    title: "Finestre in PVC con Profilo Tedesco: Guida Completa 2026",
-    description: "Cosa sono le finestre PVC con profilo tedesco? Vantaggi, camere, certificazioni e perché costano meno di quanto pensi. Guida aggiornata 2026.",
+    title: "Finestre in PVC con profilo tedesco: come leggere la scheda",
+    description: "Confronta due finestre in PVC con profilo tedesco. Verifica serie, valore Uw, vetro, apertura, posa e voci escluse dal prezzo.",
     canonical: `${B}/blog/finestre-pvc-profilo-tedesco-guida-completa`,
     lang: "it", alternateIt: `${B}/blog/finestre-pvc-profilo-tedesco-guida-completa`, alternateRo: `${B}/ro/blog/ferestre-pvc-profil-german-ghid-complet`,
     breadcrumb: [{name:"Home",url:`${B}/`},{name:"Blog",url:`${B}/blog`},{name:"Finestre PVC Profilo Tedesco",url:`${B}/blog/finestre-pvc-profilo-tedesco-guida-completa`}],
