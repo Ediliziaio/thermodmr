@@ -571,8 +571,8 @@ const PAGES: Record<string, PageMeta> = {
     },
   },
   "/diventa-rivenditore": {
-    title: "Diventa Rivenditore ThermoDMR — Prezzi di Fabbrica",
-    description: "Diventa rivenditore ThermoDMR: prezzi di fabbrica su finestre PVC profilo tedesco, supporto tecnico dedicato, margini competitivi. Candidati ora.",
+    title: "Diventa rivenditore di serramenti in PVC | ThermoDMR",
+    description: "Hai uno showroom o installi finestre? Scopri come candidarti alla rete ThermoDMR, quali informazioni preparare e come richiedere supporto tecnico.",
     canonical: `${B}/diventa-rivenditore`,
     lang: "it",
     alternateIt: `${B}/diventa-rivenditore`,

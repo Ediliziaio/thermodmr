@@ -40,8 +40,8 @@ const DiventaRivenditore = () => {
   return (
     <div className="min-h-screen bg-white">
       <SeoHead
-        title={isRo ? "Devino Distribuitor ThermoDMR — Maximizează Profiturile" : "Diventa Rivenditore ThermoDMR — Massimizza i Tuoi Margini"}
-        description={isRo ? "Alătură-te rețelei de distribuitori ThermoDMR. Prețuri de fabrică, suport marketing, formare tehnică și marje competitive. Candidatură gratuită." : "Unisciti alla rete di rivenditori ThermoDMR. Prezzi di fabbrica, supporto marketing, formazione tecnica e margini competitivi. Candidatura gratuita."}
+        title={isRo ? "Devino Distribuitor ThermoDMR — Maximizează Profiturile" : "Diventa rivenditore di serramenti in PVC | ThermoDMR"}
+        description={isRo ? "Alătură-te rețelei de distribuitori ThermoDMR. Prețuri de fabrică, suport marketing, formare tehnică și marje competitive. Candidatură gratuită." : "Hai uno showroom o installi finestre? Scopri come candidarti alla rete ThermoDMR, quali informazioni preparare e come richiedere supporto tecnico."}
         canonical={isRo ? "/ro/devino-distribuitor" : "/diventa-rivenditore"}
         lang={lang}
         hreflangIt="/diventa-rivenditore"
@@ -100,6 +100,13 @@ const DiventaRivenditore = () => {
       </section>
 
       {/* Vantaggi */}
+      {!isRo && (
+        <section className="mx-auto max-w-3xl px-6 pt-12 text-gray-900">
+          <h2 className="text-2xl font-bold">Come presentare il tuo showroom di serramenti</h2>
+          <p className="mt-4">Indica in quali province lavori, se segui anche la posa e quali finestre ordinano più spesso i tuoi clienti. Per discutere una fornitura concreta, porta un esempio senza dati personali con numero di aperture, misure indicative, colore e tipo di vetro.</p>
+          <p className="mt-3">Chiedi di separare il costo degli infissi da trasporto e accessori e di specificare chi segue le richieste dopo la consegna. A parità di configurazione puoi confrontare il costo effettivo per il tuo punto vendita.</p>
+        </section>
+      )}
       <section ref={vantaggiRef} id="vantaggi-rivenditore" className="py-16 sm:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <motion.div initial="hidden" animate={vantaggiInView ? "visible" : "hidden"} variants={stagger} className="text-center mb-10 sm:mb-16">
